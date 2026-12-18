@@ -477,7 +477,13 @@ section {
     text-transform: uppercase;
 }
 
-.text-link span[aria-hidden="true"] {
+.arrow {
+    width: 1em;
+    height: 1em;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.35;
     transition: transform 180ms ease;
 }
 
@@ -712,11 +718,6 @@ section {
     border-bottom: 1px solid var(--line);
 }
 
-.credential-links a > span[aria-hidden="true"] {
-    flex: 0 0 auto;
-    transition: transform 180ms ease;
-}
-
 /* Experience */
 
 .experience-list {
@@ -828,7 +829,7 @@ section {
     white-space: nowrap;
 }
 
-.row-action span {
+.row-action .arrow {
     transition: transform 460ms var(--ease-out);
 }
 
@@ -915,11 +916,8 @@ section {
 }
 
 .project-arrow {
-    flex: 0 0 auto;
     color: var(--ink);
-    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
     font-size: 28px;
-    line-height: 1;
     transition: color 360ms var(--ease-out), transform 500ms var(--ease-out);
 }
 
@@ -938,7 +936,7 @@ section {
     color: #d3d2cc;
 }
 
-.demonstration-row:focus-visible .row-action span {
+.demonstration-row:focus-visible .row-action .arrow {
     transform: translate(4px, -4px);
 }
 
@@ -1024,11 +1022,6 @@ section {
     overflow-wrap: anywhere;
 }
 
-.contact-email > span[aria-hidden="true"] {
-    flex: 0 0 auto;
-    transition: transform 180ms ease;
-}
-
 .contact-links {
     display: grid;
     margin-top: clamp(90px, 12vw, 180px);
@@ -1052,10 +1045,6 @@ section {
     letter-spacing: 0.06em;
     text-transform: uppercase;
     transition: background-color 180ms ease, color 180ms ease;
-}
-
-.contact-links a > span[aria-hidden="true"] {
-    transition: transform 180ms ease;
 }
 
 .site-footer {
@@ -1146,10 +1135,10 @@ section {
         color: var(--white);
     }
 
-    .text-link:hover span[aria-hidden="true"],
-    .credential-links a:hover > span[aria-hidden="true"],
-    .contact-email:hover > span[aria-hidden="true"],
-    .contact-links a:hover > span[aria-hidden="true"] {
+    .text-link:hover .arrow,
+    .credential-links a:hover > .arrow,
+    .contact-email:hover > .arrow,
+    .contact-links a:hover > .arrow {
         transform: translate(3px, -3px);
     }
 
@@ -1168,7 +1157,7 @@ section {
         color: #d3d2cc;
     }
 
-    .demonstration-row:hover .row-action span {
+    .demonstration-row:hover .row-action .arrow {
         transform: translate(4px, -4px);
     }
 
